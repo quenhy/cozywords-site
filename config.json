@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "interstitial": {
+    "easy": {
+      "playSeconds": 120,
+      "solvedWords": 1
+    },
+    "medium": {
+      "playSeconds": 120,
+      "solvedWords": 1
+    },
+    "hard": {
+      "playSeconds": 120,
+      "solvedWords": 1
+    },
+    "veryHard": {
+      "playSeconds": 120,
+      "solvedWords": 1
+    }
+  }
+}

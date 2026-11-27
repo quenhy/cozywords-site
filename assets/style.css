@@ -1,0 +1,36 @@
+:root{--paper:#FBF4E8;--ink:#141414;--muted:#6B5F55;--card:#fff;--line:#D9CDBB;
+--primary:#F57C2A;--link:#C2581A;--pencil:#FFC21A;--blue:#4A9FE8;--green:#3CC59A;--purple:#9A72E8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+font:17px/1.6 "Nunito",-apple-system,"Hiragino Maru Gothic ProN","Baloo Bhaijaan 2",system-ui,sans-serif}
+a{color:var(--link);font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+header img{width:56px;height:56px;border-radius:14px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+header .name{font-weight:900;font-size:26px;line-height:1.1;text-decoration:none;color:var(--ink)}
+nav.langs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px}
+nav.langs a{text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--ink);
+border-radius:999px;padding:2px 12px;font-size:14px;font-weight:800}
+nav.langs a[aria-current]{background:var(--pencil)}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);
+padding:22px 22px 10px;margin:0 0 26px}
+h1{font-weight:900;font-size:34px;line-height:1.15;margin:0 0 6px}
+h2{font-weight:900;font-size:21px;margin:26px 0 6px}
+.card h2:first-child{margin-top:0}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+.hero{display:flex;align-items:center;gap:18px;margin:0 0 22px}
+.mascot{position:relative;width:120px;flex:0 0 120px;aspect-ratio:1}
+.mascot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.bubble{background:var(--card);border:3px solid var(--ink);border-radius:18px;padding:12px 16px;
+box-shadow:4px 4px 0 var(--ink);font-weight:800}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0 0 26px}
+.tile{display:block;text-decoration:none;color:var(--ink);border:3px solid var(--ink);border-radius:18px;
+box-shadow:5px 5px 0 var(--ink);padding:18px;font-weight:900;font-size:20px}
+.tile small{display:block;font-weight:600;font-size:15px;color:var(--ink);opacity:.8}
+.tile.blue{background:#A8E6F0}.tile.yellow{background:#FFE38A}
+ul{padding-inline-start:22px}li{margin:4px 0}
+.mail{display:inline-block;background:var(--primary);color:#fff;text-decoration:none;border:3px solid var(--ink);
+border-radius:14px;box-shadow:4px 4px 0 var(--ink);padding:10px 18px;font-weight:900;margin:4px 0 16px}
+footer{color:var(--muted);font-size:14px;text-align:center}
+@media (max-width:520px){h1{font-size:28px}.mascot{width:88px;flex-basis:88px}.card{padding:18px 16px 6px}}
