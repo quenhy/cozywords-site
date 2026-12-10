@@ -2,20 +2,24 @@
   "version": 1,
   "interstitial": {
     "easy": {
-      "playSeconds": 120,
+      "playSeconds": 180,
       "solvedWords": 1
     },
     "medium": {
-      "playSeconds": 120,
+      "playSeconds": 180,
       "solvedWords": 1
     },
     "hard": {
-      "playSeconds": 120,
+      "playSeconds": 180,
       "solvedWords": 1
     },
     "veryHard": {
-      "playSeconds": 120,
+      "playSeconds": 180,
       "solvedWords": 1
     }
+  },
+  "energy": {
+    "max": 3,
+    "refillMinutes": 60
   }
 }
